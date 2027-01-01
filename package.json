@@ -17,24 +17,24 @@
     "start": "astro dev"
   },
   "dependencies": {
-    "@astrojs/rss": "4.0.19",
-    "@astrojs/sitemap": "3.7.4",
-    "@fontsource/nebula-sans": "5.3.0",
-    "@fontsource/source-code-pro": "5.3.0",
-    "astro": "7.3.5",
-    "sharp": "0.35.5"
+    "@astrojs/rss": "4.0.20",
+    "@astrojs/sitemap": "3.7.8",
+    "@fontsource/nebula-sans": "5.3.1",
+    "@fontsource/source-code-pro": "5.3.2",
+    "astro": "7.5.3",
+    "sharp": "0.35.6"
   },
   "devDependencies": {
-    "@astrojs/check": "0.9.10",
-    "@tailwindcss/vite": "4.3.3",
-    "@types/node": "25.9.8",
+    "@astrojs/check": "0.9.12",
+    "@tailwindcss/vite": "4.3.5",
+    "@types/node": "26.6.12",
     "husky": "9.1.7",
-    "lint-staged": "17.6.0",
-    "prettier": "3.9.9",
-    "prettier-plugin-astro": "1.1.0",
+    "lint-staged": "17.7.1",
+    "prettier": "3.10.3",
+    "prettier-plugin-astro": "1.1.2",
     "prettier-plugin-tailwindcss": "0.8.1",
     "tailwindcss": "^4.3.3",
     "typescript": "6.0.3"
   },
-  "packageManager": "pnpm@12.8.1"
+  "packageManager": "pnpm@12.31.0"
 }
